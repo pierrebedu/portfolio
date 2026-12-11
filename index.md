@@ -1,6 +1,11 @@
 # Portfolio
 ---
 
+## GitHub scanning agent
+
+[![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/sido_github_scanning_bot) \
+Production agent running at CATIE. It checks that repository description files (READMEs) exist and are understandable, and emails a proposal to the person concerned when they are not. Runs every Tuesday morning.
+
 ## GAIA Agent
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/GAIA_Agents) \
 AI agent designed to automate business workflows by handling multi-step tasks across diverse data sources.
@@ -8,11 +13,6 @@ Extracts and processes information from documents, audio, video, and web data to
 Reduces manual workload and improves productivity across operations, finance, and support teams.
 
 Langfuse observability for performance evaluation on GAIA dataset and debugging.
-
-## GitHub scanning agent
-
-[![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/sido_github_scanning_bot) \
-Production agent running at CATIE. It checks that repository description files (READMEs) exist and are understandable, and emails a proposal to the person concerned when they are not. Runs every Tuesday morning.
 
 ## RAG/Agents architecture
 
