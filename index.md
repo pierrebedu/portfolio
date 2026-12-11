@@ -4,7 +4,7 @@
 ## GitHub scanning agent
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/sido_github_scanning_bot) \
-Production agent running at CATIE. It checks that repository description files (READMEs) exist and are understandable, and emails a proposal to the person concerned when they are not. Runs every Tuesday morning.
+Production agent I built at CATIE. Every Tuesday morning it checks that project descriptions are present and clear, and emails the owner a suggested rewrite when they are missing or hard to understand.
 
 ## GAIA Agent
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/GAIA_Agents) \
