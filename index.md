@@ -8,11 +8,7 @@ Production agent I built at CATIE. Every Tuesday morning it checks that project 
 
 ## GAIA Agent
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/GAIA_Agents) \
-AI agent designed to automate business workflows by handling multi-step tasks across diverse data sources.
-Extracts and processes information from documents, audio, video, and web data to enable use cases such as report generation, invoice data extraction, and competitive intelligence.
-Reduces manual workload and improves productivity across operations, finance, and support teams.
-
-Langfuse observability for performance evaluation on GAIA dataset and debugging.
+Agent I built to finish multi-step work from documents, audio, video, and the web, such as reports, invoice details, and competitor research. I test it on GAIA, a public benchmark of real tasks, and use the results to find and fix what fails.
 
 ## RAG/Agents architecture
 
