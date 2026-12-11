@@ -4,36 +4,36 @@
 ## GitHub scanning agent
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/sido_github_scanning_bot) \
-Production agent I built at CATIE. Every Tuesday morning it checks that project descriptions are present and clear, and emails the owner a suggested rewrite when they are missing or hard to understand.
+Production LLM agent I built at CATIE. Every Tuesday morning it checks that READMEs exist and are clear, then emails the owner a suggested rewrite when they are missing or hard to understand.
 
 ## GAIA Agent
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/GAIA_Agents) \
-Agent I built to finish multi-step work from documents, audio, video, and the web, such as reports, invoice details, and competitor research. I test it on GAIA, a public benchmark of real tasks, and use the results to find and fix what fails.
+Agent I built to finish multi-step work from documents, audio, video, and the web, such as reports, invoice extraction, and competitor research. I evaluate it on the GAIA benchmark and trace failures in Langfuse.
 
 ## RAG/Agents architecture
 
-Reusable pieces for company AI, ready to run on any cloud rather than one vendor.
-A change goes live only when it scores better on tests than the version it replaces.
+GenAI architecture I am building: modular, Docker-based, and cloud-agnostic, so pieces can be reused across projects.
+Tool-calling retries on failure, and CI/CD ships a change only when benchmark scores go up.
 == work in progress ==
 
 ## QAmemBERT
 
 [![View on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-md.svg)](https://huggingface.co/CATIE-AQ/QAmembert)
 
-QAmemBERT is the strongest public French model for answering a question from a document. \
-It comes in two sizes ([base](https://huggingface.co/CATIE-AQ/QAmembert) and [large](https://huggingface.co/CATIE-AQ/QAmembert-large)) and anyone can use it for free.
+QAmemBERT is a French extractive QA model, and it leads the public benchmarks. \
+It ships in two sizes ([base](https://huggingface.co/CATIE-AQ/QAmembert) and [large](https://huggingface.co/CATIE-AQ/QAmembert-large)), both open on Hugging Face.
 
-I gathered the data, wrote the training, and checked the pilot results. Built with [Loïck Bourdois](https://lbourdois.github.io/) and [Boris Albar](https://fr.linkedin.com/in/boris-albar).
+I built the datasets and the fine-tuning scripts, and I ran the POC evaluation with [Loïck Bourdois](https://lbourdois.github.io/) and [Boris Albar](https://fr.linkedin.com/in/boris-albar).
 
 ---
 
 ## Multimodal RAG pipeline
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/catie-aq/multimodal_RAG_with_VLMs) \
-My way to answer questions about a PDF: the model looks at each page, so nobody has to extract the text first. It runs on a local machine.
+My multimodal RAG reads PDFs page by page, so there is no brittle parser, and it runs locally.
 
-A script to adapt a model that reads text and images to French. \
-A script to train a model that finds the right page from the question.
+I fine-tuned a vision-language model (Idefics3) in French. \
+I also fine-tuned a ColPali-style embedding model for retrieval.
 
 
 
@@ -41,34 +41,32 @@ A script to train a model that finds the right page from the question.
 ## Realtime object detection with a camera
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/pierrebedu/experiment_k) \
-Live detection of objects from a camera, on an ordinary computer: collect the images, train the model, serve it, and test it.
+Realtime object detection on a live camera, on CPU. I took it from dataset and training to a FastAPI service, with unit tests, shipped as Docker or systemd.
 
 
 ---
 
 ## Scoring app with explainability
-A copy of a scoring tool I made for a client. \
+A scoring app I built for a client. This copy is here to try. \
 [app here!](https://scoring-app-km5j.onrender.com)\
-It estimates whether a quote will be won, and shows which factors drove that call. \
-The free host takes about five minutes to start, then it works.
+Gradient boosting predicts whether a quotation will succeed, and SHAP shows what drives each score. \
+The free host takes about five minutes to wake up.
 
 --- 
 
 ## Quantization pipeline
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-View_on_GitHub-blue?logo=GitHub)](https://github.com/catie-aq/infere-anything-FAST) \
-Make a trained model smaller so it answers faster, on cheaper machines.
-
-A light shrink, or a stronger one when memory is tight. 
+A pipeline I built to quantize any ONNX model to FP16 or INT8 and run inference much faster. 
 
 ---
 
 ## Efficient ML/DL presentation
 [View the PDF presentation](https://github.com/pierrebedu/portfolio/blob/main/techintome_efficientML_public_version.pdf) \
-A 2023 workshop I ran for data scientists, data engineers, and developers. \
-Few words on the slides; most of the value is in the discussion.
+A 2023 workshop I gave to data scientists, data engineers, and developers on efficient ML and deep learning. \
+The slides stay light so the room does the thinking. \
 
-A short guessing game keeps the room with me.
+A live guessing game keeps people with me.
 
 ---
 
